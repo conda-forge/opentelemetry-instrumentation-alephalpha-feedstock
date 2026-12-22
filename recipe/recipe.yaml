@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-alephalpha
-  version: "0.64.1"
+  version: "0.64.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_alephalpha-${{ version }}.tar.gz
-  sha256: 42f864751eee5b78a22b24d7d939bae300837e5e3342547b63e8db815a688ad6
+  sha256: 727bb81372803bc0ac71069a6251e70c6b3f07cb805aa22cda6aa140b5b3cc8f
 
 build:
   number: 0
